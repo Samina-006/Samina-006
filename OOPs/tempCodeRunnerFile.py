@@ -1,0 +1,1 @@
+self.percentage=str((self.phy+self.chem+self.math)/3)+"%"
