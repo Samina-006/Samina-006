@@ -1,5 +1,5 @@
 Python for beginners notes
-## Hi there 👋
+
 
 <!--
 **Samina-006/Samina-006** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
